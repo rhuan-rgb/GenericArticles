@@ -4,23 +4,23 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Home | GenericArticles</title>
-    <link rel="stylesheet" href="../styles.css" />
+    <link rel="stylesheet" href="src/styles.css" />
   </head>
   <body>
     <header class="header">
       <div>
-        <a href="home.html" class="site-brand">
+        <a href="index.html" class="site-brand">
           <h1 id="site-title">GenericArticles</h1>
           <p class="subtitle">for english students</p>
         </a>
       </div>
 
       <nav>
-        <a href="search.html" class="nav-item">Search</a>
+        <a href="src/pages/search.html" class="nav-item">Search</a>
         <text>|</text>
-        <a href="create.html" class="nav-item">Create</a>
+        <a href="src/pages/create.html" class="nav-item">Create</a>
         <text>|</text>
-        <a href="about.html" class="nav-item">About Us</a>
+        <a href="src/pages/about.html" class="nav-item">About Us</a>
       </nav>
     </header>
 
@@ -42,7 +42,7 @@
           target="_blank"
           rel="noopener noreferrer"
           ><img
-            src="../assets/images/githubcat.png"
+            src="src/assets/images/githubcat.png"
             alt="GitHub Cat"
             style="height: 30px; width: auto"
         /></a>
@@ -85,7 +85,7 @@
         box.className = "box";
         box.innerHTML = `
         <a href="${article.link}" style="text-decoration: none; color: inherit;">
-          <img src="../assets/images/${article.image}" class="box-image">
+          <img src="src/assets/images/${article.image}" class="box-image">
           <p style="font-weight: bold; color: #5f71e9;">${article.tag}</p>
           <h2 class="box-title">${article.title}</h2>
         </a>
