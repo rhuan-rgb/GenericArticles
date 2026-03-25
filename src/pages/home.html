@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Home | GenericArticles</title>
+    <link rel="stylesheet" href="../styles.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div>
+        <a href="home.html" class="site-brand">
+          <h1 id="site-title">GenericArticles</h1>
+          <p class="subtitle">for english students</p>
+        </a>
+      </div>
+
+      <nav>
+        <a href="search.html" class="nav-item">Search</a>
+        <text>|</text>
+        <a href="create.html" class="nav-item">Create</a>
+        <text>|</text>
+        <a href="about.html" class="nav-item">About Us</a>
+      </nav>
+    </header>
+
+    <main>
+      <h1 class="main-body-title">
+        Do you want to read something interesting and practice your English
+        skills at the same time? Enjoy our website!
+      </h1>
+      <div class="boxes">
+        <!-- The boxes will be generated here by JavaScript -->
+      </div>
+    </main>
+
+    <footer class="footer">
+      <p>
+        Created by Rhuan
+        <a
+          href="https://github.com/rhuan"
+          target="_blank"
+          rel="noopener noreferrer"
+          ><img
+            src="../assets/images/githubcat.png"
+            alt="GitHub Cat"
+            style="height: 30px; width: auto"
+        /></a>
+      </p>
+    </footer>
+
+    <script>
+      const articles = [
+        {
+          title:
+            "Top 5 Poppy Seed Recipes To Try: Nutty, Aromatic Dishes Worth Trying",
+          image: "1.png",
+          link: "https://www.restaurantindia.in/article/top-5-poppy-seed-recipes-to-try-nutty-aromatic-dishes-worth-trying.15505",
+          tag: "Food",
+        },
+        {
+          title:
+            "Trump's Gaza Board of Peace chief presses Hamas to disarm 'without delay'",
+          image: "2.png",
+          link: "https://www.thenationalnews.com/news/mena/2026/03/24/trumps-gaza-peace-envoy-presses-hamas-to-disarm-without-delay/",
+          tag: "Politics",
+        },
+        {
+          title: "Mega Man X5: Every Possible Ending (& How To Trigger Them)",
+          image: "X.png",
+          link: "https://gamerant.com/mega-man-x-every-ending/",
+          tag: "Gaming",
+        },
+      ];
+
+      const container = document.querySelector(".boxes");
+
+      articles.forEach((article) => {
+        const link = document.createElement("a");
+        link.href = `${article.link}`;
+        link.style.textDecoration = "none";
+        link.style.color = "inherit";
+
+        const box = document.createElement("div");
+        box.className = "box";
+        box.innerHTML = `
+        <a href="${article.link}" style="text-decoration: none; color: inherit;">
+          <img src="../assets/images/${article.image}" class="box-image">
+          <p style="font-weight: bold; color: #5f71e9;">${article.tag}</p>
+          <h2 class="box-title">${article.title}</h2>
+        </a>
+      `;
+        container.appendChild(box);
+      });
+    </script>
+  </body>
+</html>
